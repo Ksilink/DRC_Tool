@@ -399,14 +399,14 @@
             // pCAToolStripMenuItem
             // 
             this.pCAToolStripMenuItem.Name = "pCAToolStripMenuItem";
-            this.pCAToolStripMenuItem.Size = new System.Drawing.Size(106, 22);
+            this.pCAToolStripMenuItem.Size = new System.Drawing.Size(107, 22);
             this.pCAToolStripMenuItem.Text = "PCA";
             this.pCAToolStripMenuItem.Click += new System.EventHandler(this.pCAToolStripMenuItem_Click);
             // 
             // tSNEToolStripMenuItem
             // 
             this.tSNEToolStripMenuItem.Name = "tSNEToolStripMenuItem";
-            this.tSNEToolStripMenuItem.Size = new System.Drawing.Size(106, 22);
+            this.tSNEToolStripMenuItem.Size = new System.Drawing.Size(107, 22);
             this.tSNEToolStripMenuItem.Text = "T-SNE";
             this.tSNEToolStripMenuItem.Click += new System.EventHandler(this.tSNEToolStripMenuItem_Click);
             // 
@@ -588,9 +588,9 @@
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(1090, 494);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(72, 13);
+            this.label4.Size = new System.Drawing.Size(46, 13);
             this.label4.TabIndex = 26;
-            this.label4.Text = "Compound ID";
+            this.label4.Text = "BatchID";
             // 
             // button5
             // 
